@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fruit Fall Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="navbar">
+<div class="logo">
+<h2>Fruit Fall 🍎</h2>
+</div>
+<div class="stats">
+<div>Score: <span id="score">0</span></div>
+<div>Lives: <span id="lives">3</span></div>
+<div>Combo: <span id="combo">0</span></div>
+<div>Time: <span id="time">0</span></div>
+<div>High Score: <span id="highScore">0</span></div>
+</div>
+<div class="settings">
+<label>Mode</label>
+<select id="mode">
+<option>Infinite</option>
+<option>Timed</option>
+</select>
+<label>Difficulty</label>
+<select id="difficulty">
+<option>Easy</option>
+<option>Medium</option>
+<option>Hard</option>
+</select>
+</div>
+</div>
+<div id="gameArea">
+<div id="basket">🧺</div>
+</div>
+<div id="gameOver" class="hidden">
+<h2>Game Over</h2>
+<p>Final Score: <span id="finalScore"></span></p>
+<button onclick="restartGame()">Play</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
