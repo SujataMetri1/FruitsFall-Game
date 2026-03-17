@@ -1,79 +1,92 @@
-body{
-margin:0;
-font-family:Arial;
-background:#0b1020;
-color:white;
+/* Body & Navbar */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background:#0b1020;
+  color: white;
 }
 
-.navbar{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:10px 20px;
-background:#111a35;
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #111a35;
+  color: white;
+  flex-wrap: wrap;
 }
 
-.logo{
-color:#ffcc00;
+.navbar h2 {
+  margin: 3%;
 }
 
-.stats{
-display:flex;
-gap:20px;
+.stats {
+  display: flex;
+  gap: 15px; /* space between stats */
+  align-items: center;
 }
 
-.settings{
-display:flex;
-gap:10px;
-align-items:center;
+.stats div {
+  margin: 0;
+}
+#gameArea, .navbar {
+  display: none; /* hide until game starts */
+}
+#startScreen {
+  text-align: center;
+  margin-top: 100px;
 }
 
-select{
-padding:5px;
-border-radius:5px;
+.settings {
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
 
-#gameArea{
-position:relative;
-width:700px;
-height:500px;
-margin:20px auto;
-background:linear-gradient(#3b003b,#14001f);
-overflow:hidden;
-border-radius:10px;
+/* Game Area */
+#gameArea {
+  width: 700px;
+  height: 500px;
+  border: 2px solid purple;
+  margin: 20px auto;
+  position: relative;
+  background: rgba(128, 0, 90, 0.397);
+  overflow: hidden;
+  border-radius: 10px;
 }
 
-.fruit{
-position:absolute;
-font-size:30px;
+#basket {
+  position: absolute;
+  bottom: 0;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  font-size: 40px;
+  cursor: pointer;
 }
 
-#basket{
-position:absolute;
-bottom:10px;
-left:320px;
-font-size:40px;
+.fruit {
+  position: absolute;
+  font-size: 40px;
+  user-select: none;
 }
 
-#gameOver{
-position:absolute;
-top:50%;
-left:50%;
-transform:translate(-50%,-50%);
-background:#111;
-padding:20px;
-border-radius:10px;
-text-align:center;
+/* Game Over Screen */
+#gameOver {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgb(180, 163, 163);
+  border: 3px solid wheat;
+  padding: 20px 50px;
+  border-radius: 10px;
+  display: none;
+  z-index: 100;
 }
 
-.hidden{
-display:none;
-}
-
-button{
-padding:10px 20px;
-background:orange;
-border:none;
-border-radius:5px;
-cursor:pointer;
+#level {
+  font-weight: bold;
 }
